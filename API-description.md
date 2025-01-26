@@ -145,8 +145,5 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Research and Documentation|Jalal Ghaffar|4.5 Hours| 
+|Research and Project Setup|Hidayat Ur Rehman|4.5 Hours| 
