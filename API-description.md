@@ -103,6 +103,7 @@ The consumer will interact with a unified system responsible for transforming th
 7. The OUTPUT is consumed from the LLM_MODEL.
 8. The OUTPUT is processed by the system.
 9. The OUTPUT is sent back to the consumer of CohesionAPI.
+![CohesionAPI System Design](https://drive.google.com/file/d/1uGikiisE0SVQqx_li28WQ8r1IX2VNqOn/view?usp=sharing)
 
 ---
 
