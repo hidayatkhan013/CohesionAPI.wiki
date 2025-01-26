@@ -106,8 +106,9 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
+There could be thousands of different use cases that one could implement with a unified API, depending on its capabilities. Below are examples of how the API can be used for both a client and a service.
 
-:pencil2: *Write your text here*
+**Client using CohesionAPI**: A developer who wants to build a coding companion as a personal project that generates code snippets and explains different concepts. For this use case, the developer can use CohesionAPI to connect to multiple LLMs. This reduces the complexity of writing and handling code for each LLM separately; the developer only needs to understand the CohesionAPI and can then build a great chatbot to receive coding guidance from different LLMs
 
 
 
