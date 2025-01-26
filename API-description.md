@@ -110,6 +110,8 @@ There could be thousands of different use cases that one could implement with a 
 
 **Client using CohesionAPI**: A developer who wants to build a coding companion as a personal project that generates code snippets and explains different concepts. For this use case, the developer can use CohesionAPI to connect to multiple LLMs. This reduces the complexity of writing and handling code for each LLM separately; the developer only needs to understand the CohesionAPI and can then build a great chatbot to receive coding guidance from different LLMs
 
+**Service using CohesionAPI:** Let's assume a SaaS CRM and Email Marketing tool in which the end-users interact with their customers and send different emails based on their active campaigns. The CRM tool could use CohesionAPI to analyze customer data for their end-users and provide recommendations to help them win over their customers, or, just give an overall health score for each customer. This would give end-users a clearer picture of their business. Similarly, in this case, the CRM tool only needs to know the type of activity to be performed and pick the right endpoint, and CohesionAPI handles the rest. This is an example of a service using such a tool behind the scenes to help their actual end-users make the right business decisions.
+
 ---
 
 ## Related work
