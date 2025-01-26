@@ -131,6 +131,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 [Merge.dev](https://www.merge.dev/) is the biggest example of unified APIs in the SaaS integrations space. It is a developer-first product that provides a unified API for a wide range of SaaS platforms, including CRMs, HRMs, ATS, and other similar verticals. Merge offers standard schemas for different objects across these platforms, allowing developers to communicate with APIs like Salesforce, HubSpot, and Mailchimp. Developers only need to learn Merge's API, as Merge normalizes the data structures for both incoming and outgoing data across these apps. It handles the breakdown of the data schema and transforms it into a structure accepted by each API. You only need to focus on one API, and Merge takes care of the rest. Additionally, Merge provides a unified method for managing authentication across various applications used in SaaS integrations. Another feature is the ability to get real-time data by setting up webhooks. Merge is a classic example of a REST API, backed by comprehensive documentation for the different objects supported by applications across various SaaS verticals and their APIs.
 
+A real-world example of a company using Merge could be [Thryv](https://www.thryv.com/). Thryv uses Merge to provide a handful of integrations within their [app marketplace](https://www.thryv.com/marketplace/#popular-apps), which are then used by their users to sync data with different SaaS applications. It allows users to sync their contacts between QuickBooks Online, along with other examples as well.
+
 ---
 
 ## Use of AI
