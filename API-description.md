@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+CohesionAPI is a unified API that serves as middleware for various publicly available LLMs. It is a platform that helps users connect to different LLMs using their credentials in one central place. By providing access to multiple LLMs through a single API, all you need to do is understand how CohesionAPI works, and let it handle the API for the LLM you're interested in. Need content summarized? Use CohesionAPI. Need to generate an image? Use CohesionAPI. In this ever-changing world of LLMs, all you need to focus on is one API and schema, and the rest is taken care of for you. The API can be integrated into any system, depending on the use case.
 
 ---
 
