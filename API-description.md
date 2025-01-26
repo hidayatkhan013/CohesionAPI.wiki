@@ -89,7 +89,20 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+A consumer can use CohesionAPI to retrieve generative data from different Large Language Models. The user has access to a list of endpoints, and each endpoint resource is responsible for selecting a model, generating an input task for that model, and then sending it to the selected LLM to perform the task and return the output back to the consumer for processing.
+
+A consumer of CohesionAPI must have access to the service with a valid authentication object. There are rate limits in place, and the system communicates with various external services. The models can be used to generate images, generate text, summarize text, or perform any number of tasks supported by these LLMs.
+
+The consumer will interact with a unified system responsible for transforming the user input into a format accepted by the LLM. To understand the basic premise, please refer to the points below and the diagram to understand what CohesionAPI stands for:
+> 1. A CONSUMER makes a request to an ENDPOINT.
+> 2. The user’s AUTHENTICATION is checked. If it fails, the request is denied; otherwise, it proceeds.
+> 3. If valid, the RATE LIMIT is checked. If the limit is consumed, access is denied; otherwise, it proceeds.
+> 4. The ENDPOINT identifies the MODEL.
+> 5. The TASK input is then generated for the MODEL.
+> 6. A request is made to the external MODEL.
+> 7. The OUTPUT is consumed from the MODEL.
+> 8. The OUTPUT is processed by the system.
+> 9. The OUTPUT is sent back to the consumer of CohesionAPI.
 
 ---
 
