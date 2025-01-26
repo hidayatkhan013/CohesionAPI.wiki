@@ -137,7 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-Used ChatGPT to fix grammatical errors and basic formatting. Prompt used: "Fix the grammar of the provided text without changing the overall tone of the text." This was was prompt followed by the actual content that was needed to be fixed.
+I used ChatGPT to fix grammatical errors and basic formatting. The prompt I used was: "Fix the grammar of the provided text without changing the overall tone of the text." This prompt was followed by the actual content that needed to be corrected.
 
 ---
 
